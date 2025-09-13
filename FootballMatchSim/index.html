@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MATCH SIM</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Welcome to Football Match Simulator</h1>
+  <section>
+    <div class="team-selection">
+      <div class="team-block">
+        <h3>Select Team 1:</h3>
+        <div class="team-grid" id="team1list">
+          <button class="team-button" data-team="Germany" style="background-color: black; color: white">Germany</button>
+          <button class="team-button" data-team="England" style="background-color: rgb(240, 240, 240); color: red;">England</button>
+          <button class="team-button" data-team="Brazil" style="background-color: yellow; color: blue;">Brazil</button>
+          <button class="team-button" data-team="Argentina" style="background-color: rgb(88, 188, 255); color: rgb(255, 255, 255);">Argentina</button>
+          <button class="team-button" data-team="Spain" style="background-color: rgb(197, 42, 3); color: rgb(252, 248, 4);">Spain</button>
+        </div>
+      </div>
+      <div class="team-block">
+        <h3>Select Team 2:</h3>
+        <div class="team-grid" id="team2list">
+          <button class="team-button" data-team="Germany" style="background-color: black; color: white">Germany</button>
+          <button class="team-button" data-team="England" style="background-color: rgb(240, 240, 240); color: red;">England</button>
+          <button class="team-button" data-team="Brazil" style="background-color: yellow; color: blue;">Brazil</button>
+          <button class="team-button" data-team="Argentina" style="background-color: rgb(88, 188, 255); color: rgb(255, 255, 255);">Argentina</button>
+          <button class="team-button" data-team="Spain" style="background-color: rgb(197, 42, 3); color: rgb(252, 248, 4);">Spain</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="scoring">
+    <div class="scoreboard">
+      <span id="team1">T1</span>
+      <button class="increment" id="inct1score">+</button>
+      <span id="t1score">0</span>
+      <span>:</span>
+      <span id="t2score">0</span>
+      <button class="increment" id="inct2score">+</button>
+      <span id="team2">T2</span>
+      <button id="saveMatch">Save Match</button>
+      <button id="resetScore">Reset</button>
+    </div>
+  </section>
+
+  <section class="leaderboard-section">
+    <h2>Leaderboard Rankings</h2>
+    <table id="leaderboard">
+      <thead>
+        <tr>
+          <th>Team</th><th>MP</th><th>W</th><th>D</th><th>L</th><th>PTS</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

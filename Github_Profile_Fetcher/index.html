@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Profile Fetcher</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <label for="requestUrl">Enter GitHub Profile:</label>
+  <input id="requestUrl" placeholder="Valid GitHub usename" value="">
+  <button id="fetchBtn">Fetch Profile</button>
+
+  <div class="profile-card">
+    <h1>GitHub API Profile</h1>
+    <img alt="profile-pic" id="picture">
+    <div id="username">---</div>
+    <div><span id="followers">---</span> followers</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
